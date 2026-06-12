@@ -30,7 +30,7 @@ The dataset used in this project was retrieved from Kaggle:
 
 ---
 
-## 🎯 Purpose of the Project
+## 🎯 Purpose of the Assignment
 The primary goal of this project is to perform a rigorous **Data Quality Assessment & Preprocessing** pipeline, broken down into the following operational tasks:
 
 * **Task 1: Identify Data Quality Issues**
